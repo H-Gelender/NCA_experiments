@@ -12,6 +12,7 @@ dependencies = [
     "opencv-python>=5.1.0.95",
     "pydantic>=2.14.4",
     "torch>=2.15.0",
+    "torchvision>=0.29.2",
 ]
 
 [project.scripts]
