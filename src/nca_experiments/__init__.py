@@ -1,2 +1,5 @@
 def main() -> None:
-    print("Hello from nca-experiments!")
+    """Lance l’entraînement depuis la commande nca-experiments."""
+    from .train_mnist import main as train_mnist
+
+    train_mnist()
